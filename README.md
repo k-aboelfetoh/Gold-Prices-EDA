@@ -110,7 +110,7 @@ pip install pandas numpy matplotlib seaborn statsmodels
 ## 🏃‍♂️ How to Run
 ```bash
 # Clone repository
-git clone https://github.com/USERNAME/gold-prices-eda.git
+git clone https://github.com/k-aboelfetoh/Gold-Prices-EDA
 
 # Navigate to folder
 cd gold-prices-eda
@@ -121,8 +121,6 @@ jupyter notebook
 
 ---
 
-## 👤 Author
-**Name:** Your Name  
-**Email:** your.email@example.com  
-**GitHub:** [Your GitHub Profile](https://github.com/USERNAME)  
-**LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/USERNAME)
+## 📬 Contact
+
+For custom reports or dashboard solutions, feel free to contact me on [GitHub](https://github.com/k-aboeletoh) or via email at **kareemkhaled758@gmail.com**.
